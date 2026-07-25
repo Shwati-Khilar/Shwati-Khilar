@@ -1,7 +1,7 @@
 <h1 align="center">👋 Hi, I'm Shwati Khilar!</h1>
 
 <p align="center">
-💻 B.Tech CSE Student(2023-2027) | 🚀 Full Stack Developer | 🤖 Tech Enthusiast | Java & DSA Enthusiast
+ 💻 B.Tech CSE Student (2023-2027) | 🚀 Full Stack Developer | 🤖 Tech Enthusiast
 </p>
 
 ---
