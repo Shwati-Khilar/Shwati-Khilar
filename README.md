@@ -1,7 +1,7 @@
 <h1 align="center">👋 Hi, I'm Shwati Khilar!</h1>
 
 <p align="center">
-💻 B.Tech CSE Student | 🚀 Full Stack Developer | 🤖 Tech Enthusiast
+💻 B.Tech CSE Student(2023-2027) | 🚀 Full Stack Developer | 🤖 Tech Enthusiast | Java & DSA Enthusiast
 </p>
 
 ---
@@ -11,44 +11,34 @@ I’m a B.Tech Computer Science student at KIIT (2023–2027) who loves turning 
 
 ---
 
-## 💻 Technical Skills
+## 🛠️ Tech Stack
 
-**Languages:**  Java, C, Python  
+**Languages:** Java • C • Python • JavaScript
 
-**Frontend:**  React.js, HTML5, CSS3, Tailwind CSS  
+**Frontend:** React • Next.js • HTML • CSS • Tailwind CSS
 
-**Backend:**  Node.js, JavaScript, Next.js 
+**Backend:** Node.js • Express.js
 
-**Tools & Technologies:**  Git, GitHub, VS Code  
+**Database:** MongoDB • MariaDB
 
-**Core Subjects:**  Data Structures, Operating Systems, OOP, DBMS  
+**Tools:** Git • GitHub • VS Code • Postman
 
-**Data & Visualization:**  Power BI ,Flask 
-
----
-
-## 🚀 Projects
-
-### 💬 Chat App – Real-Time Messaging Platform
-- Built using MERN Stack + Socket.io  
-- Achieved <200ms real-time messaging  
-- Supports 100+ concurrent users  
-- Efficient MongoDB storage for 1000+ messages  
+**Core CS:** DSA • OOP • DBMS • Operating Systems
 
 ---
+## 🚀 Featured Projects
 
-### 🔍 VeriLabel – OCR Compliance System
-- Built UI using React + Tailwind  
-- Reduced manual verification effort  
-- Integrated OCR & validation APIs  
-- Improved workflow efficiency by ~30%  
+### ✈️ FirstFly Airlines
+Full-stack airline booking platform with seat selection, Razorpay integration, QR boarding pass, and PNR-based check-in.
 
----
+### 💬 Chat App
+Real-time MERN chat application using Socket.io with instant messaging.
 
-### 🤖 AI Chatbot (Gemini Clone)
-- Real-time responses (~1–2 sec latency)  
-- Integrated Google Gemini API  
-- Supports file uploads & dynamic UI  
+### 🔍 VeriLabel
+OCR-based compliance verification platform built using React and REST APIs.
+
+### 🤖 Gemini AI Chatbot
+Google Gemini powered chatbot with responsive UI and file upload support.
 
 ---
 
