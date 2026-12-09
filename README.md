@@ -307,7 +307,6 @@ I regularly practice Data Structures and Algorithms in **Java**, focusing on pro
 | FED KIIT | Marketing Lead | Contributed to outreach and increased event participation by 20%. |
 | IEEE CTSoc KIIT | Administrative Lead | Coordinated conference operations, logistics, registrations, and teams. |
 | KIIT Animal & Environment Welfare Society | General Volunteer | Supported welfare initiatives impacting 50+ animals. |
-| KIIT MUN ECO SOC | Society Member | Contributed to student society activities and initiatives. |
 
 ---
 
